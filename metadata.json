@@ -1,0 +1,6 @@
+{
+  "name": "배차관리",
+  "description": "화물차 배차 등록, 현황 관리 및 기사 확인/운행 완료를 지원하는 반응형 배차 관리 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
